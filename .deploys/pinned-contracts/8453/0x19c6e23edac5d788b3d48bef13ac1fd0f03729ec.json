@@ -1,0 +1,32 @@
+{
+  "name": "Lockbox",
+  "address": "0x19c6e23edac5d788b3d48bef13ac1fd0f03729ec",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "withdraw",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "stateMutability": "payable",
+      "type": "receive"
+    },
+    {
+      "inputs": [],
+      "name": "owner",
+      "outputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "filePath": "Lockbox/Lockbox.sol",
+  "pinnedAt": 1754298261917
+}

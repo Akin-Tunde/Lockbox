@@ -1,0 +1,70 @@
+{
+	"compiler": {
+		"version": "0.8.17+commit.8df45f5f"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "owner",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "withdraw",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Lockbox.sol": "Lockbox"
+		},
+		"evmVersion": "london",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 100
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Lockbox.sol": {
+			"keccak256": "0x4e959bd22d4df5705a481852c2215334564f1b049c2180fa2da41d7b4acb8212",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://173e1edbfd1992be1135a5bd6e3765c5296a37e2914980d3443f093bb396dc90",
+				"dweb:/ipfs/QmYwpZcWQ27nggp73pU6zWYzgGDefQS1GJs38C3WRutAWM"
+			]
+		}
+	},
+	"version": 1
+}
